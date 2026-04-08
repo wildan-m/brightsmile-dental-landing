@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightSmile Dental - Free new patient consultation</title>
+  <meta name="description" content="Book a free 20-minute new patient consultation with BrightSmile Dental. Same-week appointments available." />
+  <meta name="theme-color" content="#0e7490" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%A6%B7%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">BS</span>
+        <div>
+          <div class="brand-name">BrightSmile Dental</div>
+          <div class="brand-sub">New patient clinic</div>
+        </div>
+      </a>
+      <a href="tel:+15551234567" class="topbar-phone">(555) 123-4567</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">Free new patient consultation</span>
+          <h1>Gentle, modern dental care - without the long wait.</h1>
+          <p class="lede">
+            Book a free 20-minute consultation with one of our dentists. We review your goals, check for concerns, and walk you through any treatment options. No pressure, no surprise fees.
+          </p>
+          <ul class="bullets">
+            <li><span class="tick">&#10003;</span> Same-week appointments for new patients</li>
+            <li><span class="tick">&#10003;</span> Transparent, itemized estimates before any work</li>
+            <li><span class="tick">&#10003;</span> Accepts most major insurance plans</li>
+            <li><span class="tick">&#10003;</span> Sedation and anxiety-friendly options</li>
+          </ul>
+        </div>
+
+        <aside class="form-card" aria-labelledby="formHeading">
+          <div class="form-head">
+            <h2 id="formHeading">Book your free consultation</h2>
+            <p>We will call you within one business hour to confirm a time.</p>
+          </div>
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="reason">What brings you in?</label>
+              <select id="reason" name="reason" required>
+                <option value="">Select one</option>
+                <option value="cleaning">Cleaning &amp; check-up</option>
+                <option value="cosmetic">Cosmetic (whitening, veneers)</option>
+                <option value="pain">Pain or urgent concern</option>
+                <option value="implants">Implants / restoration</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+
+            <!--
+              Hidden fields: UTM parameters and meta that the client's CRM
+              needs for attribution. These get populated by app.js on page
+              load and included in every submission. DO NOT remove.
+            -->
+            <input type="hidden" name="utm_source" />
+            <input type="hidden" name="utm_medium" />
+            <input type="hidden" name="utm_campaign" />
+            <input type="hidden" name="utm_term" />
+            <input type="hidden" name="utm_content" />
+            <input type="hidden" name="gclid" />
+            <input type="hidden" name="fbclid" />
+            <input type="hidden" name="landing_page" />
+            <input type="hidden" name="referrer" />
+            <input type="hidden" name="first_seen_at" />
+            <input type="hidden" name="submitted_at" />
+
+            <!-- Honeypot - real visitors leave this blank -->
+            <div class="hp" aria-hidden="true">
+              <label>Do not fill this field</label>
+              <input type="text" name="company" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              Book my free consultation
+            </button>
+            <p class="fine-print">
+              By submitting, you agree to be contacted about your booking. We never share your details.
+            </p>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-inner">
+        <div class="trust-item">
+          <strong>4.9 / 5</strong>
+          <span>over 820 Google reviews</span>
+        </div>
+        <div class="trust-item">
+          <strong>12,000+</strong>
+          <span>patients cared for since 2012</span>
+        </div>
+        <div class="trust-item">
+          <strong>Same-week</strong>
+          <span>appointments available</span>
+        </div>
+        <div class="trust-item">
+          <strong>0% interest</strong>
+          <span>payment plans on qualifying work</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Tell us about you</h3>
+            <p>Fill out the short form. It takes less than a minute.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>We call you back</h3>
+            <p>A coordinator calls within one business hour to confirm a time.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Visit us free</h3>
+            <p>Meet the dentist, get answers, and leave with a clear plan - no pressure.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>&copy; BrightSmile Dental &middot; 123 Maple Ave, Suite 400</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="tel:+15551234567">(555) 123-4567</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
